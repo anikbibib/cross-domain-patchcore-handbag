@@ -107,7 +107,21 @@ h1,h2,h3,p,ul,ol,dl,figure{margin:0}h1,h2,.result h3{font-family:var(--serif);li
 
 <section id="methods" aria-labelledby="methods-title">
  <p class="eyebrow">Approach</p><h2 id="methods-title">PatchCore methodology</h2>
- <p class="intro">The notebook uses a frozen ImageNet-pretrained ResNet feature extractor. Layer 2 and Layer 3 feature maps are fused after resizing Layer 3 to the Layer 2 spatial dimensions. The resulting 384-dimensional patch descriptors are compared with a memory bank using nearest-neighbor Euclidean distance.</p>
+ 
+<p class="intro">
+  The implementation is based on the PatchCore anomaly detection
+  framework proposed by Roth et al. <a href="#ref3">[3]</a>.
+  A frozen ImageNet-pretrained ResNet18 is used as the feature
+  extractor, following the Torchvision implementation
+  <a href="#ref4">[4]</a>. Layer 2 and Layer 3 feature maps are
+  fused after resizing Layer 3 to match the spatial dimensions
+  of Layer 2, producing 384-dimensional patch descriptors.
+  These descriptors are compared with a memory bank of normal
+  patch features using nearest-neighbor Euclidean distance
+  <a href="#ref3">[3]</a>.
+</p>
+
+ 
  <ol class="flow" aria-label="Experimental workflow">
   <li><strong>Prepare data</strong><span>200 normal catalog images and 40 customer test images</span></li>
   <li><strong>Extract features</strong><span>Frozen ResNet18 · Layer 2 + Layer 3</span></li>
@@ -115,8 +129,9 @@ h1,h2,h3,p,ul,ol,dl,figure{margin:0}h1,h2,.result h3{font-family:var(--serif);li
   <li><strong>Score anomalies</strong><span>Nearest-neighbor patch distance and image-level max score</span></li>
  </ol>
  <div class="columns">
-  <div class="panel"><h3>Feature extractor</h3><ul><li>Backbone: ResNet18 pretrained weights.</li><li>Feature stages: Layer 2 and Layer 3.</li><li>Layer 3 is bilinearly resized to Layer 2 spatial size.</li><li>Concatenated feature dimension: 384.</li><li>Feature extractor parameters are frozen.</li></ul></div>
-  <div class="panel"><h3>PatchCore scoring</h3><ul><li>Patch features are compared with memory-bank vectors using Euclidean distance (<code>torch.cdist</code>).</li><li>Each patch score is its nearest-neighbor distance.</li><li>Patch scores are reconstructed into a spatial anomaly map.</li><li>Image-level anomaly score is the maximum patch distance.</li><li>Performance is evaluated using image-level AUROC.</li></ul></div>
+  <div class="panel"><h3>Feature extractor</h3><ul><li>Backbone: ResNet18 pretrained weights <a href="#ref4">[4]</a>.</li><li>Feature stages: Layer 2 and Layer 3.</li><li>Layer 3 is bilinearly resized to Layer 2 spatial size.</li><li>Concatenated feature dimension: 384.</li><li>Feature extractor parameters are frozen.</li></ul></div>
+  <div class="panel"><h3>PatchCore scoring</h3><ul><li>Patch features are compared with memory-bank vectors using
+  Euclidean distance (torch.cdist), following the PatchCore nearest-neighbour principle <a href="#ref3">[3]</a>. (<code>torch.cdist</code>).</li><li>Each patch score is its nearest-neighbor distance.</li><li>Patch scores are reconstructed into a spatial anomaly map.</li><li>Image-level anomaly score is the maximum patch distance.</li><li>Performance is evaluated using image-level AUROC.</li></ul></div>
  </div>
  <div class="method-details"><h3>Main configuration recorded in notebook</h3><div class="table-wrap"><table><thead><tr><th>Setting</th><th>Notebook value</th></tr></thead><tbody>
   <tr><th>Input resolution</th><td>256 × 256 in the main E1–E7 experiments</td></tr><tr><th>Backbone</th><td>ResNet18 pretrained on ImageNet</td></tr><tr><th>Feature layers</th><td>Layer 2 + Layer 3</td></tr><tr><th>Feature dimension</th><td>384</td></tr><tr><th>Memory sampling</th><td>5% in controlled E1–E6 comparison; 10% in separate E2 resolution study</td></tr><tr><th>Random seed</th><td>42 for memory-bank sampling</td></tr><tr><th>Evaluation set</th><td>20 customer-good + 20 customer-defect</td></tr><tr><th>Metric</th><td>Image-level AUROC</td></tr>
