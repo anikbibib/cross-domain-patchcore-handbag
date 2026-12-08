@@ -1,0 +1,6 @@
+Metric,Value
+Training images,200.0
+Customer-good images,20.0
+Customer-defect images,20.0
+Memory bank size,2000.0
+Image-level AUROC,0.6525

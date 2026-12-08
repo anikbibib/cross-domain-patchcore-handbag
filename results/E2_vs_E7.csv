@@ -1,0 +1,3 @@
+Experiment,Method,Image_AUROC
+E2,Foreground Segmentation (Mask R-CNN),0.7325
+E7,Background Removal (rembg u2net),0.5975
