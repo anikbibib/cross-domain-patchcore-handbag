@@ -159,10 +159,61 @@ h1,h2,h3,p,ul,ol,dl,figure{margin:0}h1,h2,.result h3{font-family:var(--serif);li
   <tr><th>Memory sampling · 100%</th><td class="num">0.6250</td><td class="num">3.3850</td><td>Memory bank: 204,800 patches.</td></tr><tr><th>Memory sampling · 50%</th><td class="num">0.6075</td><td class="num">1.6904</td><td>Memory bank: 102,400 patches.</td></tr><tr><th>Memory sampling · 20%</th><td class="num">0.6450</td><td class="num">0.7074</td><td>Memory bank: 40,960 patches.</td></tr><tr><th>Memory sampling · 10%</th><td class="num">0.6400</td><td class="num">0.3640</td><td>Memory bank: 20,480 patches.</td></tr><tr><th>Memory sampling · 5%</th><td class="num">0.6525</td><td class="num">0.1916</td><td>Memory bank: 10,240 patches.</td></tr><tr><th>Memory sampling · 2%</th><td class="num">0.6475</td><td class="num">0.0938</td><td>Memory bank: 4,096 patches.</td></tr><tr><th>Memory sampling · 1%</th><td class="num">0.6525</td><td class="num">0.0687</td><td>Memory bank: 2,048 patches.</td></tr>
  </tbody></table></div><p class="small">The notebook reports these timings for its sampling experiment; compare them only within that experiment's timing procedure.</p></div>
  <div class="result-list">
-  <article class="result"><p class="tag">Figure 3 · Segmentation comparison</p><h3>Original image and detected handbag foreground</h3><figure><div class="placeholder" data-figure="segmentation"><span><strong>Add E2 segmentation examples</strong></span><span>Show original customer image beside Mask R-CNN foreground output.</span></div><figcaption>Notebook E2 uses Mask R-CNN with COCO handbag class 31 and a 0.50 score threshold.</figcaption></figure></article>
-  <article class="result"><p class="tag">Figure 4 · Anomaly localization</p><h3>PatchCore anomaly heatmap and overlay</h3><figure><div class="placeholder" data-figure="heatmap"><span><strong>Add E2 anomaly heatmap</strong></span><span>Show original, segmented image, anomaly map, and overlay.</span></div><figcaption>The notebook reconstructs a spatial anomaly map from nearest-neighbor patch distances and upsamples it to the input image size.</figcaption></figure></article>
-  <article class="result"><p class="tag">Figure 5 · E7 comparison</p><h3>Mask R-CNN segmentation versus rembg background removal</h3><figure><div class="placeholder" data-figure="e7comparison"><span><strong>Add E2 and E7 visual comparison</strong></span><span>Include original, cleaned image, heatmap, and overlay if available.</span></div><figcaption>E7 achieved AUROC 0.5975, compared with 0.7325 for E2 in the notebook's direct comparison.</figcaption></figure></article>
- </div>
+  
+  
+<article class="result">
+  <p class="tag">Figure 3 · E2 segmentation and anomaly localization</p>
+  <h3>E2 Foreground Segmentation and Anomaly Localization</h3>
+  <figure>
+    <div class="placeholder" data-figure="segmentation">
+      <span><strong>Add Figure 3 image</strong></span>
+      <span>Original customer image, foreground segmentation, anomaly map, and anomaly overlay.</span>
+    </div>
+    <figcaption>
+      Visualization of the E2 PatchCore approach using Mask R-CNN
+      foreground segmentation. The anomaly map is generated from
+      nearest-neighbor patch distances, while the overlay highlights
+      regions with higher anomaly scores.
+    </figcaption>
+  </figure>
+</article>
+
+<article class="result">
+  <p class="tag">Figure 4 · Resolution comparison</p>
+  <h3>Effect of Input Resolution on PatchCore Anomaly Maps</h3>
+  <figure>
+    <div class="placeholder" data-figure="heatmap">
+      <span><strong>Add Figure 4 image</strong></span>
+      <span>Comparison of anomaly maps and overlays at 256×256, 384×384, and 512×512.</span>
+    </div>
+    <figcaption>
+      Comparison of PatchCore anomaly maps generated at three input
+      resolutions. The visualization illustrates differences in
+      spatial anomaly patterns and image-level anomaly scores across
+      the tested resolutions.
+    </figcaption>
+  </figure>
+</article>
+
+<article class="result">
+  <p class="tag">Figure 5 · E2 and E7 comparison</p>
+  <h3>Comparison of Mask R-CNN Segmentation and rembg Background Removal</h3>
+  <figure>
+    <div class="placeholder" data-figure="e7comparison">
+      <span><strong>Add Figure 5 image</strong></span>
+      <span>Original image, E2 foreground segmentation, E7 background removal, and their anomaly maps and overlays.</span>
+    </div>
+    <figcaption>
+      Visual comparison between E2 using Mask R-CNN foreground
+      segmentation and E7 using rembg background removal.
+      E2 achieved an image-level AUROC of 0.7325, while E7 achieved
+      0.5975, indicating better anomaly detection performance for E2
+      under the evaluated experimental setting.
+    </figcaption>
+  </figure>
+</article>
+
+
 </section>
 
 <section id="discussion" aria-labelledby="discussion-title">
