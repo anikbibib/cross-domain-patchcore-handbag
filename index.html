@@ -305,21 +305,71 @@ OUTPUT_PATH = BASE_DIR / "results"</code></pre>
   <li>U²-Net / rembg. <a href="https://github.com/danielgatis/rembg">rembg repository</a>.</li>
   <li>[Add dataset source, dataset license, and any additional method references actually used.]</li>
  </ol>
- <div class="panel" style="margin-top:1rem"><h3>Individual contribution</h3><p> This project was independently conducted, including dataset preparation, notebook implementation, experimental design, model configuration, performance evaluation, and result analysis.
-The main contributions include:
-- Preparing and organizing the handbag image dataset, consisting of normal company catalog images and customer review images.
-- Implementing the PatchCore anomaly detection pipeline using a pretrained ResNet18 feature extractor.
-- Designing and conducting experiments involving foreground segmentation, L2 normalization, photometric augmentation, multi-view memory banks, and ResNet50 feature extraction.
-- Evaluating model performance using image-level AUROC and comparing different experimental configurations.
-- Investigating the effects of input resolution and memory-bank sampling on anomaly detection performance.
-- Analyzing anomaly localization results and comparing different foreground segmentation approaches.
+ 
+<div class="panel contribution" style="margin-top:1rem">
+  <h3>Individual Contribution</h3>
 
-**Tools and AI Assistance**
-- **Google Colaboratory (Google Colab):** Used as the cloud-based environment for coding, model implementation, execution, and experiments. Google Gemini was accessed within the Colab environment to assist with coding, debugging, and research-related tasks.
-- **ChatGPT (OpenAI):** Used to assist with methodological explanations, code development, debugging, result interpretation, and research writing.
+  <p>
+    This project was independently conducted, including dataset preparation,
+    notebook implementation, experimental design, model configuration,
+    performance evaluation, and result analysis.
+  </p>
 
-  **Reused Resources**
-This research builds upon the PatchCore anomaly detection methodology and uses existing libraries, architectures, and pretrained models, including PyTorch, ResNet18, Mask R-CNN, and rembg U²-Net. These resources were adapted and applied to the handbag image dataset. The experimental design, implementation, evaluation, and interpretation were conducted by the researcher.]</p></div>
+  <h4>Main Contributions</h4>
+  <ul>
+    <li>
+      Preparing and organizing the handbag image dataset, consisting of
+      normal company catalog images and customer review images.
+    </li>
+    <li>
+      Implementing the PatchCore anomaly detection pipeline using a
+      pretrained ResNet18 feature extractor.
+    </li>
+    <li>
+      Designing and conducting experiments involving foreground
+      segmentation, L2 normalization, photometric augmentation,
+      multi-view memory banks, and ResNet50 feature extraction.
+    </li>
+    <li>
+      Evaluating model performance using image-level AUROC and comparing
+      different experimental configurations.
+    </li>
+    <li>
+      Investigating the effects of input resolution and memory-bank
+      sampling on anomaly detection performance.
+    </li>
+    <li>
+      Analyzing anomaly localization results and comparing different
+      foreground segmentation approaches.
+    </li>
+  </ul>
+
+  <h4>Tools and AI Assistance</h4>
+  <ul>
+    <li>
+      <strong>Google Colaboratory (Google Colab):</strong>
+      Used as the cloud-based environment for coding, model implementation,
+      execution, and experiments. Google Gemini was accessed within the
+      Colab environment to assist with coding, debugging, and
+      research-related tasks.
+    </li>
+    <li>
+      <strong>ChatGPT (OpenAI):</strong>
+      Used to assist with methodological explanations, code development,
+      debugging, result interpretation, and research writing.
+    </li>
+  </ul>
+
+  <h4>Reused Resources</h4>
+  <p>
+    This research builds upon the PatchCore anomaly detection methodology
+    and uses existing libraries, architectures, and pretrained models,
+    including PyTorch, ResNet18, Mask R-CNN, and rembg U²-Net.
+    These resources were adapted and applied to the handbag image dataset.
+    The experimental design, implementation, evaluation, and interpretation
+    were conducted by the researcher.
+  </p>
+</div>
 </section>
 <footer>EEB532 Pattern Recognition · Cross-Domain PatchCore for Real-World Visual Anomaly Detection in E-Commerce Satchel Bags</footer>
 </article></main>
