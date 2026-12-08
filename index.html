@@ -158,15 +158,28 @@ h1,h2,h3,p,ul,ol,dl,figure{margin:0}h1,h2,.result h3{font-family:var(--serif);li
 
 <section id="experiments" aria-labelledby="experiments-title">
  <p class="eyebrow">Experimental design</p><h2 id="experiments-title">Experiments E1–E7</h2>
- <p class="intro">The notebook compares the original RGB baseline with preprocessing and representation variants. E1–E6 form the controlled comparison reported in the notebook's final comparison table; E7 is a separate rembg background-removal experiment.</p>
+ 
+<p class="intro">
+  The experiments compare the original PatchCore baseline with
+  different preprocessing and feature representation variants.
+  The baseline follows the PatchCore framework proposed by Roth
+  et al. <a href="#ref3">[3]</a>. E1–E6 form the controlled
+  comparison reported in the notebook's final comparison table,
+  while E7 is a separate background-removal experiment using
+  the U²-Net-based approach <a href="#ref6">[6]</a>.
+</p>
+ 
  <div class="table-wrap"><table><thead><tr><th>Experiment</th><th>Configuration</th><th>Purpose</th></tr></thead><tbody>
   <tr><th>E1</th><td>Original RGB PatchCore</td><td>Baseline without foreground segmentation.</td></tr>
-  <tr><th>E2</th><td>PatchCore + Mask R-CNN foreground segmentation</td><td>Focus feature extraction on the detected handbag; neutral-gray background.</td></tr>
+  <tr><th>E2</th><td>PatchCore + Mask R-CNN foreground segmentation</td><td>
+  PatchCore + Mask R-CNN foreground segmentation
+  <a href="#ref3">[3]</a>, <a href="#ref5">[5]</a>
+</td></tr>
   <tr><th>E3</th><td>E2 + L2 feature normalization</td><td>Test whether normalized patch descriptors improve nearest-neighbor scoring.</td></tr>
   <tr><th>E4</th><td>Controlled photometric augmentation</td><td>Test augmentation of normal training images.</td></tr>
   <tr><th>E5</th><td>Multi-view normal memory bank</td><td>Test a memory bank intended to represent multiple product views.</td></tr>
   <tr><th>E6</th><td>ResNet50 feature extractor</td><td>Compare a deeper backbone with ResNet18.</td></tr>
-  <tr><th>E7</th><td>Background removal using rembg U²-Net</td><td>Compare automatic background removal with the E2 segmentation approach.</td></tr>
+  <tr><th>E7</th><td>Background removal using rembg U²-Net</td><td>Background removal using rembg U²-Net <a href="#ref6">[6]</a></td></tr>
  </tbody></table></div>
  <div class="note" style="margin-top:1rem"><strong>Comparison protocol</strong><p>E1–E6 results are reported from the notebook's controlled experiment summary. E7 is evaluated separately and compared directly with E2 in the final notebook cell. Do not treat the E7 result as part of an identical fully controlled E1–E6 table without checking all settings.</p></div>
 </section>
