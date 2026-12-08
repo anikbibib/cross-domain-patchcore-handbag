@@ -105,7 +105,24 @@ h1,h2,h3,p,ul,ol,dl,figure{margin:0}h1,h2,.result h3{font-family:var(--serif);li
  <div class="method-details"><h3>Main configuration recorded in notebook</h3><div class="table-wrap"><table><thead><tr><th>Setting</th><th>Notebook value</th></tr></thead><tbody>
   <tr><th>Input resolution</th><td>256 × 256 in the main E1–E7 experiments</td></tr><tr><th>Backbone</th><td>ResNet18 pretrained on ImageNet</td></tr><tr><th>Feature layers</th><td>Layer 2 + Layer 3</td></tr><tr><th>Feature dimension</th><td>384</td></tr><tr><th>Memory sampling</th><td>5% in controlled E1–E6 comparison; 10% in separate E2 resolution study</td></tr><tr><th>Random seed</th><td>42 for memory-bank sampling</td></tr><tr><th>Evaluation set</th><td>20 customer-good + 20 customer-defect</td></tr><tr><th>Metric</th><td>Image-level AUROC</td></tr>
  </tbody></table></div></div>
- <div class="result" style="margin-top:1rem"><p class="tag">Figure 2 · Method overview</p><h3>Cross-domain PatchCore pipeline</h3><figure><div class="placeholder" data-figure="pipeline"><span><strong>Add pipeline diagram</strong></span><span>Company normal catalog images → ResNet features → memory bank → customer review scoring → anomaly map.</span></div><figcaption>Diagram should reflect the implemented notebook pipeline, not an unimplemented production system.</figcaption></figure></div>
+ <div class="result" style="margin-top:1rem">
+  <p class="tag">Figure 2 · Method overview</p>
+  <h3>Cross-domain PatchCore pipeline</h3>
+
+  <figure>
+    <img
+      src="pipeline.png"
+      alt="Cross-domain PatchCore methodology pipeline"
+      style="width:100%; height:auto; display:block; border-radius:12px;"
+    >
+
+    <figcaption>
+      Implemented workflow: company-normal catalog images, preprocessing, ResNet18 feature extraction, memory-bank construction, nearest-neighbor anomaly scoring, and image-level AUROC evaluation.
+    </figcaption>
+  </figure>
+</div>
+
+
 </section>
 
 <section id="experiments" aria-labelledby="experiments-title">
