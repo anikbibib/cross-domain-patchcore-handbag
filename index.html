@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Cross-Domain PatchCore for Real-World Visual Anomaly Detection in E-Commerce Satchel Bags.">
+<title>Cross-Domain PatchCore | EEB532 Pattern Recognition</title>
+<style>
+:root{color-scheme:light;--paper:#faf9f5;--white:#fffefa;--ink:#172924;--muted:#455b52;--line:#d6dfd6;--accent:#27634d;--accent-light:#e9f1e8;--sidebar:#152d27;--on-dark:#eaf4eb;--dark-muted:#baccc0;--sidebar-width:16rem;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*,*::before,*::after{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.65 var(--sans)}a{color:var(--accent);text-underline-offset:.18em}a:hover{text-decoration-thickness:.14em}:focus-visible{outline:2px solid currentColor;outline-offset:.25rem}
+.skip{position:fixed;z-index:5;top:1rem;left:1rem;padding:.5rem 1rem;background:var(--white);transform:translateY(-200%)}.skip:focus{transform:translateY(0)}
+h1,h2,h3,p,ul,ol,dl,figure{margin:0}h1,h2,.result h3{font-family:var(--serif);line-height:1.1}h1{font-size:clamp(2.5rem,5.1vw,4.8rem);letter-spacing:-.05em;max-width:16em}h1 em{display:inline-block;color:var(--accent);font-weight:400}h2{font-size:clamp(2rem,3.6vw,3rem);letter-spacing:-.037em;margin-bottom:1.1rem}h3{font-size:1.075rem;line-height:1.38}p+p{margin-top:.8rem}[hidden]{display:none!important}
+.sidebar{position:fixed;inset:0 auto 0 0;width:var(--sidebar-width);display:flex;flex-direction:column;overflow-y:auto;padding:1.75rem 1.3rem;background:var(--sidebar);color:var(--on-dark)}.sidebar a{color:inherit}.brand{display:flex;gap:.85rem;align-items:center;text-decoration:none}.brand-mark{display:grid;place-items:center;width:2.55rem;height:2.55rem;flex:none;border-radius:.65rem;background:#c7ddc3;color:var(--sidebar);font:700 .84rem var(--sans)}.brand strong,.brand small{display:block}.brand strong{font-size:.96rem}.brand small{color:var(--dark-muted);font-size:.79rem}.nav-title{margin:1.5rem 0 .75rem;padding:1.25rem .55rem 0;border-top:1px solid #496159;color:var(--dark-muted);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase}.nav-list{list-style:none;padding:0;display:grid;gap:.12rem}.nav-list a{display:block;padding:.38rem .58rem;border-radius:.3rem;font-size:.88rem;text-decoration:none}.nav-list a:hover,.nav-list a[aria-current=location]{background:#304941}.sidebar-note{margin-top:auto;padding:1.12rem .55rem 0;color:var(--dark-muted);font-size:.84rem}.sidebar-note p{padding-top:1rem;border-top:1px solid #496159}.sidebar-note strong{color:var(--on-dark)}.menu-toggle{display:none}main{margin-left:var(--sidebar-width)}.report{width:min(100% - 5.5rem,63rem);margin:auto}section{padding-block:clamp(2.6rem,5.5vw,4.6rem);border-bottom:1px solid var(--line);scroll-margin-top:1.1rem}.overview{padding-top:clamp(3rem,7.3vw,6.1rem)}.eyebrow{margin-bottom:1.05rem;color:var(--accent);font-size:.78rem;font-weight:750;letter-spacing:.12em;text-transform:uppercase}.lead{max-width:45rem;margin-top:1.5rem;font-size:clamp(1.08rem,2vw,1.28rem);color:var(--muted)}.meta{display:flex;flex-wrap:wrap;gap:.6rem 1.7rem;margin:1.5rem 0 1.6rem;font-size:.9rem}.meta div{display:flex;flex-wrap:wrap;gap:.24rem .5rem}dt{font-weight:700}dd{margin:0;color:var(--muted)}.note{padding:1rem 1.2rem;border-left:.25rem solid var(--accent);border-radius:0 .55rem .55rem 0;background:var(--accent-light)}.note p{margin-top:.35rem}.intro{max-width:50rem;color:var(--muted)}.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.25rem}.panel{padding:1.1rem 1.25rem;background:var(--white);border:1px solid var(--line);border-radius:.55rem}.panel p{margin-top:.45rem}.tag{color:var(--accent);font-size:.8rem;font-weight:750;letter-spacing:.075em;text-transform:uppercase}.panel .tag{margin:0 0 .3rem}.profile{margin-top:.8rem}.profile div{padding:.56rem 0}.profile div+div{border-top:1px solid var(--line)}.profile dd{overflow-wrap:anywhere}.panel ul,.steps,.references{padding-left:1.25rem}.panel ul{margin-top:.55rem}li+li{margin-top:.35rem}.nav-list li+li{margin:0}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem;list-style:none;margin:1.3rem 0;padding:0;counter-reset:flow}.flow li{margin:0;padding:.8rem .9rem;border:1px solid var(--line);border-radius:.45rem;background:var(--accent-light);counter-increment:flow}.flow li:before{content:counter(flow,decimal-leading-zero);color:var(--accent);font-size:.78rem;font-weight:750;display:block}.flow strong,.flow span{display:block}.flow span{font-size:.89rem;color:var(--muted)}.method-details{margin-top:1.25rem}.table-wrap{margin-top:.65rem;overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--white)}th,td{padding:.68rem .85rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}thead th{background:var(--accent-light)}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}.result-list{display:grid;gap:1.15rem;margin-top:1.3rem}.result{padding:1.2rem 1.35rem 1.35rem;border:1px solid var(--line);background:var(--white);border-radius:.65rem}.result h3{margin-top:.28rem;font-size:clamp(1.37rem,2.6vw,1.8rem)}.result figure{margin-top:.9rem}.placeholder{min-height:9rem;display:grid;align-content:center;justify-items:center;gap:.32rem;text-align:center;padding:1.25rem;border-radius:.42rem;color:var(--muted);border:1px dashed #9eafa2;background:repeating-linear-gradient(90deg,transparent 0 calc(12.5% - 1px),#dfe8df calc(12.5% - 1px) 12.5%),#f5f8f2}.placeholder span{background:#f5f8f2;padding-inline:.45rem}.placeholder strong{color:var(--ink)}.figure-link{display:block}.figure-link img{display:block;width:100%;max-height:36rem;object-fit:contain;background:#f2f5ef;border-radius:.42rem}figcaption{margin-top:.65rem;color:var(--muted);font-size:.92rem}.writeups{display:grid;gap:.8rem;margin-top:1.25rem}.steps,.references{margin-top:.65rem}.steps li{padding:.12rem 0}pre{overflow-x:auto;padding:.95rem 1.15rem;margin:1rem 0;border-radius:.55rem;background:var(--sidebar);color:var(--on-dark)}code{font-family:ui-monospace,Consolas,monospace;font-size:.87em;overflow-wrap:anywhere}pre code{overflow-wrap:normal}.resources{margin-top:1.2rem}.resources ul{list-style:none;padding:0;margin-top:.45rem;display:grid;gap:.3rem}.resources li{margin:0}.resources span{color:var(--muted)}.metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin:1.2rem 0}.metric{padding:1rem;background:var(--white);border:1px solid var(--line);border-radius:.55rem}.metric strong{display:block;font:2rem/1.1 var(--serif);color:var(--accent)}.metric span{display:block;margin-top:.35rem;color:var(--muted);font-size:.85rem}.small{font-size:.88rem;color:var(--muted)}footer{padding:1.35rem 0 2.65rem;font-size:.88rem;color:var(--muted)}
+@media(max-width:63rem){.report{width:min(100% - 3.5rem,63rem)}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:48rem){.sidebar{position:static;width:auto;display:block;padding:.8rem 1rem}.sidebar-top{display:flex;align-items:center;justify-content:space-between;gap:.8rem}.menu-toggle{display:inline-block;background:transparent;color:inherit;border:1px solid #82998b;border-radius:.35rem;padding:.43rem .7rem;font:inherit;font-size:.88rem;cursor:pointer}.nav-title{display:none}.nav-list{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:.75rem}.sidebar nav[data-collapsed=true]{display:none}.sidebar-note{display:none}main{margin-left:0}.report{width:calc(100% - 2rem)}.metric-grid{grid-template-columns:1fr}}@media(max-width:31rem){.columns{grid-template-columns:1fr}.meta div{display:block}.result{padding:.85rem}}@media print{.sidebar,.skip{display:none}main{margin-left:0}.report{width:100%}section{padding:1rem 0;break-inside:auto}h2,h3{break-after:avoid}.panel,figure,tr{break-inside:avoid}pre{white-space:pre-wrap;background:#f1f1f1;color:#182522}body{background:white}}
+</style>
+</head>
+<body>
+<a class="skip" href="#overview">Skip to report</a>
+<aside class="sidebar" aria-label="Report navigation">
+ <div class="sidebar-top">
+  <a class="brand" href="#overview"><span class="brand-mark" aria-hidden="true">PC</span><span><strong>EEB532 Final Project</strong><small>Pattern Recognition</small></span></a>
+  <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="report-nav" aria-expanded="true" hidden>Contents</button>
+ </div>
+ <nav id="report-nav" aria-label="Report sections"><p class="nav-title">Research report</p><ol class="nav-list">
+  <li><a href="#overview">Overview</a></li><li><a href="#questions">Research questions</a></li><li><a href="#dataset">Dataset</a></li><li><a href="#methods">Methodology</a></li><li><a href="#experiments">Experiments</a></li><li><a href="#results">Results &amp; figures</a></li><li><a href="#discussion">Discussion</a></li><li><a href="#limitations">Limitations</a></li><li><a href="#reproduce">Reproduce</a></li><li><a href="#references">References</a></li>
+ </ol></nav>
+ <div class="sidebar-note"><p><strong>Individual project</strong><br>Visual Anomaly Detection · E-Commerce</p></div>
+</aside>
+<main><article class="report">
+<section class="overview" id="overview" aria-labelledby="report-title">
+ <p class="eyebrow">Pattern Recognition / Final Project / Computer Vision</p>
+ <h1 id="report-title">Cross-domain visual anomaly detection <em>with PatchCore</em></h1>
+ <p class="lead">Can a PatchCore model trained on normal company catalog photographs identify defects in customer review images of women’s satchel bags despite changes in background, viewpoint, and image-capture conditions?</p>
+ <dl class="meta">
+  <div><dt>Student</dt><dd>[Your name]</dd></div><div><dt>Student ID</dt><dd>[Your ID]</dd></div><div><dt>Course</dt><dd>EEB532 Pattern Recognition</dd></div><div><dt>Tools</dt><dd>Python · PyTorch · ResNet · PatchCore</dd></div>
+ </dl>
+ <div class="note"><strong>Project scope</strong><p>This page documents the experiments recorded in <code>021226_Bag_PatchCore.ipynb</code>. It reports the current notebook results and distinguishes the main E1–E7 comparison from the separate image-resolution and memory-sampling studies. Replace the bracketed fields and add exported figures from your own run before submission.</p></div>
+ <div class="metric-grid">
+  <div class="metric"><strong>0.7325</strong><span>Best AUROC in E1–E7 comparison · E2</span></div>
+  <div class="metric"><strong>200</strong><span>Normal company training images</span></div>
+  <div class="metric"><strong>40</strong><span>Customer test images · 20 normal + 20 defect</span></div>
+ </div>
+</section>
+
+<section id="questions" aria-labelledby="questions-title">
+ <p class="eyebrow">Background</p><h2 id="questions-title">Introduction and research questions</h2>
+ <p class="intro">The project investigates a cross-domain anomaly detection setting. Normal product images from company catalog photography are used to build a representation of normal appearance. The resulting PatchCore memory bank is then evaluated on customer review photographs, which may contain defects and differ from catalog images in viewpoint, background, and capture conditions.</p>
+ <div class="columns">
+  <div class="panel"><p class="tag">Main research question</p><h3>Can normal catalog images support defect detection in customer review images?</h3><p>The notebook evaluates whether a PatchCore-based framework can distinguish customer-good from customer-defect images under this domain shift.</p></div>
+  <div class="panel"><p class="tag">Investigated contribution</p><h3>Preprocessing-enhanced PatchCore</h3><p>Compare foreground segmentation, feature normalization, photometric augmentation, multi-view memory, backbone changes, and background removal.</p></div>
+ </div>
+</section>
+
+<section id="dataset" aria-labelledby="dataset-title">
+ <p class="eyebrow">Data</p><h2 id="dataset-title">Dataset and preparation</h2>
+ <p class="intro">The notebook loads three folders from a satchel dataset directory. The training set contains normal company images; the test set contains customer-good and customer-defect images.</p>
+ <div class="columns">
+  <div class="panel"><h3>Dataset profile</h3><dl class="profile">
+   <div><dt>Training source</dt><dd>Company/catalog normal images</dd></div>
+   <div><dt>Training images</dt><dd>200 normal images</dd></div>
+   <div><dt>Customer-good test</dt><dd>20 images</dd></div>
+   <div><dt>Customer-defect test</dt><dd>20 images</dd></div>
+   <div><dt>Total customer test</dt><dd>40 images</dd></div>
+   <div><dt>Folder structure</dt><dd><code>train/</code>, <code>test/customer_good/</code>, <code>test/customer_defect/</code></dd></div>
+  </dl></div>
+  <div class="panel"><h3>Preprocessing in notebook</h3><ul>
+   <li>Images are converted to RGB.</li><li>Input images are resized to 256 × 256 for the main experiments.</li><li>ImageNet normalization is applied using mean [0.485, 0.456, 0.406] and standard deviation [0.229, 0.224, 0.225].</li><li>The E2 segmentation method uses Mask R-CNN to detect the handbag (COCO label 31; confidence threshold 0.50) and replaces the background with neutral gray.</li>
+  </ul></div>
+ </div>
+ <div class="note" style="margin-top:1rem"><strong>Dataset interpretation</strong><p>The notebook records image counts and folder roles, but does not document the full collection protocol, exact defect taxonomy, product-SKU coverage, or licensing terms. Add those details only after verifying them from your dataset records.</p></div>
+ <div class="result" style="margin-top:1rem"><p class="tag">Figure 1 · Dataset examples</p><h3>Company normal images and customer review images</h3><figure><div class="placeholder" data-figure="datasetSamples"><span><strong>Add dataset sample montage</strong></span><span>Show representative company-normal, customer-good, and customer-defect images.</span></div><figcaption>Use anonymized, permitted sample images. Identify each group clearly.</figcaption></figure></div>
+</section>
+
+<section id="methods" aria-labelledby="methods-title">
+ <p class="eyebrow">Approach</p><h2 id="methods-title">PatchCore methodology</h2>
+ <p class="intro">The notebook uses a frozen ImageNet-pretrained ResNet feature extractor. Layer 2 and Layer 3 feature maps are fused after resizing Layer 3 to the Layer 2 spatial dimensions. The resulting 384-dimensional patch descriptors are compared with a memory bank using nearest-neighbor Euclidean distance.</p>
+ <ol class="flow" aria-label="Experimental workflow">
+  <li><strong>Prepare data</strong><span>200 normal catalog images and 40 customer test images</span></li>
+  <li><strong>Extract features</strong><span>Frozen ResNet18 · Layer 2 + Layer 3</span></li>
+  <li><strong>Build memory bank</strong><span>Random patch sampling with fixed seed</span></li>
+  <li><strong>Score anomalies</strong><span>Nearest-neighbor patch distance and image-level max score</span></li>
+ </ol>
+ <div class="columns">
+  <div class="panel"><h3>Feature extractor</h3><ul><li>Backbone: ResNet18 pretrained weights.</li><li>Feature stages: Layer 2 and Layer 3.</li><li>Layer 3 is bilinearly resized to Layer 2 spatial size.</li><li>Concatenated feature dimension: 384.</li><li>Feature extractor parameters are frozen.</li></ul></div>
+  <div class="panel"><h3>PatchCore scoring</h3><ul><li>Patch features are compared with memory-bank vectors using Euclidean distance (<code>torch.cdist</code>).</li><li>Each patch score is its nearest-neighbor distance.</li><li>Patch scores are reconstructed into a spatial anomaly map.</li><li>Image-level anomaly score is the maximum patch distance.</li><li>Performance is evaluated using image-level AUROC.</li></ul></div>
+ </div>
+ <div class="method-details"><h3>Main configuration recorded in notebook</h3><div class="table-wrap"><table><thead><tr><th>Setting</th><th>Notebook value</th></tr></thead><tbody>
+  <tr><th>Input resolution</th><td>256 × 256 in the main E1–E7 experiments</td></tr><tr><th>Backbone</th><td>ResNet18 pretrained on ImageNet</td></tr><tr><th>Feature layers</th><td>Layer 2 + Layer 3</td></tr><tr><th>Feature dimension</th><td>384</td></tr><tr><th>Memory sampling</th><td>5% in controlled E1–E6 comparison; 10% in separate E2 resolution study</td></tr><tr><th>Random seed</th><td>42 for memory-bank sampling</td></tr><tr><th>Evaluation set</th><td>20 customer-good + 20 customer-defect</td></tr><tr><th>Metric</th><td>Image-level AUROC</td></tr>
+ </tbody></table></div></div>
+ <div class="result" style="margin-top:1rem"><p class="tag">Figure 2 · Method overview</p><h3>Cross-domain PatchCore pipeline</h3><figure><div class="placeholder" data-figure="pipeline"><span><strong>Add pipeline diagram</strong></span><span>Company normal catalog images → ResNet features → memory bank → customer review scoring → anomaly map.</span></div><figcaption>Diagram should reflect the implemented notebook pipeline, not an unimplemented production system.</figcaption></figure></div>
+</section>
+
+<section id="experiments" aria-labelledby="experiments-title">
+ <p class="eyebrow">Experimental design</p><h2 id="experiments-title">Experiments E1–E7</h2>
+ <p class="intro">The notebook compares the original RGB baseline with preprocessing and representation variants. E1–E6 form the controlled comparison reported in the notebook's final comparison table; E7 is a separate rembg background-removal experiment.</p>
+ <div class="table-wrap"><table><thead><tr><th>Experiment</th><th>Configuration</th><th>Purpose</th></tr></thead><tbody>
+  <tr><th>E1</th><td>Original RGB PatchCore</td><td>Baseline without foreground segmentation.</td></tr>
+  <tr><th>E2</th><td>PatchCore + Mask R-CNN foreground segmentation</td><td>Focus feature extraction on the detected handbag; neutral-gray background.</td></tr>
+  <tr><th>E3</th><td>E2 + L2 feature normalization</td><td>Test whether normalized patch descriptors improve nearest-neighbor scoring.</td></tr>
+  <tr><th>E4</th><td>Controlled photometric augmentation</td><td>Test augmentation of normal training images.</td></tr>
+  <tr><th>E5</th><td>Multi-view normal memory bank</td><td>Test a memory bank intended to represent multiple product views.</td></tr>
+  <tr><th>E6</th><td>ResNet50 feature extractor</td><td>Compare a deeper backbone with ResNet18.</td></tr>
+  <tr><th>E7</th><td>Background removal using rembg U²-Net</td><td>Compare automatic background removal with the E2 segmentation approach.</td></tr>
+ </tbody></table></div>
+ <div class="note" style="margin-top:1rem"><strong>Comparison protocol</strong><p>E1–E6 results are reported from the notebook's controlled experiment summary. E7 is evaluated separately and compared directly with E2 in the final notebook cell. Do not treat the E7 result as part of an identical fully controlled E1–E6 table without checking all settings.</p></div>
+</section>
+
+<section id="results" aria-labelledby="results-title">
+ <p class="eyebrow">Results</p><h2 id="results-title">Results and analysis</h2>
+ <p class="intro">The main comparison shows E2 as the strongest E1–E6 configuration. The separate resolution experiment reports a higher AUROC at 512 × 512, while requiring more inference time and a larger memory bank. These are different experimental settings and should be presented separately.</p>
+ <div class="result"><p class="tag">Table 1 · Main E1–E6 comparison</p><h3>Image-level AUROC and inference time</h3><div class="table-wrap"><table><thead><tr><th>Experiment</th><th>Method</th><th class="num">AUROC</th><th class="num">Time (s/image)</th></tr></thead><tbody>
+  <tr><th>E1</th><td>Original PatchCore RGB</td><td class="num">0.6525</td><td class="num">0.0088</td></tr>
+  <tr><th>E2</th><td>PatchCore + foreground segmentation</td><td class="num"><strong>0.7325</strong></td><td class="num">0.0049</td></tr>
+  <tr><th>E3</th><td>Segmentation + L2 normalization</td><td class="num">0.5550</td><td class="num">0.0060</td></tr>
+  <tr><th>E4</th><td>Controlled photometric augmentation</td><td class="num">0.6700</td><td class="num">0.0106</td></tr>
+  <tr><th>E5</th><td>Multi-view normal memory bank</td><td class="num">0.6525</td><td class="num">0.0061</td></tr>
+  <tr><th>E6</th><td>ResNet50 feature extractor</td><td class="num">0.6700</td><td class="num">0.0167</td></tr>
+ </tbody></table></div><p class="small">Inference times are reproduced from the notebook output; hardware and timing protocol should be stated in the final report.</p></div>
+ <div class="result" style="margin-top:1rem"><p class="tag">Table 2 · Separate E2 resolution experiment</p><h3>Effect of input resolution</h3><div class="table-wrap"><table><thead><tr><th>Resolution</th><th class="num">AUROC</th><th class="num">Mean time (s/image)</th><th class="num">Memory-bank size</th></tr></thead><tbody>
+  <tr><th>256 × 256</th><td class="num">0.7200</td><td class="num">0.1590</td><td class="num">20,480</td></tr><tr><th>384 × 384</th><td class="num">0.7275</td><td class="num">0.1905</td><td class="num">46,080</td></tr><tr><th>512 × 512</th><td class="num"><strong>0.7725</strong></td><td class="num">0.2553</td><td class="num">81,920</td></tr>
+ </tbody></table></div><p class="small">This resolution study uses 10% memory sampling. Its 256 × 256 result (0.7200) is therefore not the same configuration as the 5%-sampling E2 result (0.7325) in Table 1.</p></div>
+ <div class="result" style="margin-top:1rem"><p class="tag">Table 3 · Additional experiments</p><h3>Memory sampling and E7 background removal</h3><div class="table-wrap"><table><thead><tr><th>Setting</th><th class="num">AUROC</th><th class="num">Reported time (s/image)</th><th>Notes</th></tr></thead><tbody>
+  <tr><th>E7 · rembg U²-Net</th><td class="num">0.5975</td><td class="num">0.0235</td><td>200 normal images and 40 customer test images were background-processed.</td></tr>
+  <tr><th>Memory sampling · 100%</th><td class="num">0.6250</td><td class="num">3.3850</td><td>Memory bank: 204,800 patches.</td></tr><tr><th>Memory sampling · 50%</th><td class="num">0.6075</td><td class="num">1.6904</td><td>Memory bank: 102,400 patches.</td></tr><tr><th>Memory sampling · 20%</th><td class="num">0.6450</td><td class="num">0.7074</td><td>Memory bank: 40,960 patches.</td></tr><tr><th>Memory sampling · 10%</th><td class="num">0.6400</td><td class="num">0.3640</td><td>Memory bank: 20,480 patches.</td></tr><tr><th>Memory sampling · 5%</th><td class="num">0.6525</td><td class="num">0.1916</td><td>Memory bank: 10,240 patches.</td></tr><tr><th>Memory sampling · 2%</th><td class="num">0.6475</td><td class="num">0.0938</td><td>Memory bank: 4,096 patches.</td></tr><tr><th>Memory sampling · 1%</th><td class="num">0.6525</td><td class="num">0.0687</td><td>Memory bank: 2,048 patches.</td></tr>
+ </tbody></table></div><p class="small">The notebook reports these timings for its sampling experiment; compare them only within that experiment's timing procedure.</p></div>
+ <div class="result-list">
+  <article class="result"><p class="tag">Figure 3 · Segmentation comparison</p><h3>Original image and detected handbag foreground</h3><figure><div class="placeholder" data-figure="segmentation"><span><strong>Add E2 segmentation examples</strong></span><span>Show original customer image beside Mask R-CNN foreground output.</span></div><figcaption>Notebook E2 uses Mask R-CNN with COCO handbag class 31 and a 0.50 score threshold.</figcaption></figure></article>
+  <article class="result"><p class="tag">Figure 4 · Anomaly localization</p><h3>PatchCore anomaly heatmap and overlay</h3><figure><div class="placeholder" data-figure="heatmap"><span><strong>Add E2 anomaly heatmap</strong></span><span>Show original, segmented image, anomaly map, and overlay.</span></div><figcaption>The notebook reconstructs a spatial anomaly map from nearest-neighbor patch distances and upsamples it to the input image size.</figcaption></figure></article>
+  <article class="result"><p class="tag">Figure 5 · E7 comparison</p><h3>Mask R-CNN segmentation versus rembg background removal</h3><figure><div class="placeholder" data-figure="e7comparison"><span><strong>Add E2 and E7 visual comparison</strong></span><span>Include original, cleaned image, heatmap, and overlay if available.</span></div><figcaption>E7 achieved AUROC 0.5975, compared with 0.7325 for E2 in the notebook's direct comparison.</figcaption></figure></article>
+ </div>
+</section>
+
+<section id="discussion" aria-labelledby="discussion-title">
+ <h2 id="discussion-title">Discussion</h2><div class="writeups">
+  <div class="panel"><h3>Effect of foreground segmentation</h3><p>In the E1–E6 comparison, E2 achieved the highest AUROC (0.7325), exceeding the original RGB baseline E1 (0.6525). This result suggests that isolating the handbag with Mask R-CNN was helpful under the current dataset and evaluation protocol. It does not by itself establish generalization to other products or larger customer populations.</p></div>
+  <div class="panel"><h3>Feature normalization and augmentation</h3><p>E3 (0.5550) performed below E2, so L2 normalization did not improve this implementation. E4 (0.6700) and E5 (0.6525) also did not exceed E2. E6 with ResNet50 reached 0.6700 but had a longer reported inference time than the ResNet18-based E2 configuration.</p></div>
+  <div class="panel"><h3>Resolution trade-off</h3><p>In the separate 10%-sampling resolution study, AUROC increased from 0.7200 at 256 × 256 to 0.7725 at 512 × 512. The larger input also increased mean inference time from 0.1590 to 0.2553 seconds per image and memory-bank size from 20,480 to 81,920 patches. This indicates a quality–resource trade-off in that experiment.</p></div>
+  <div class="panel"><h3>Background-removal comparison</h3><p>E7 using rembg U²-Net obtained AUROC 0.5975, lower than E2's 0.7325. In this experiment, automatic background removal did not outperform the Mask R-CNN foreground-segmentation approach. Visual inspection of masks and heatmaps is still needed to understand where each preprocessing method helps or removes useful information.</p></div>
+ </div>
+</section>
+
+<section id="limitations" aria-labelledby="limitations-title">
+ <h2 id="limitations-title">Limitations and interpretation</h2>
+ <div class="note"><strong>Interpret results cautiously</strong><p>The current notebook is a small-scale experimental study, not yet evidence of deployment-ready quality inspection.</p></div>
+ <ul class="steps">
+  <li>The test set contains 40 customer images (20 normal and 20 defect), so AUROC estimates may be sensitive to individual samples.</li>
+  <li>The notebook does not show an independent external test set or repeated runs with confidence intervals.</li>
+  <li>The dataset description does not yet fully specify defect categories, product variants, or the image collection and annotation protocol.</li>
+  <li>Mask R-CNN is pretrained on COCO; segmentation success and failure cases should be documented, including cases where the handbag is not detected.</li>
+  <li>Image-level max patch distance is used as the image score. The heatmap is a localization visualization and should not be described as pixel-level ground-truth segmentation unless pixel annotations exist.</li>
+  <li>Inference times depend on the execution environment and timing scope. State GPU/CPU details and whether preprocessing and feature extraction are included.</li>
+ </ul>
+</section>
+
+<section id="reproduce" aria-labelledby="reproduce-title">
+ <p class="eyebrow">Code and reproducibility</p><h2 id="reproduce-title">Code and project files</h2>
+ <p class="intro">The uploaded notebook reads data from Google Drive. The folder paths below reflect the structure used in the notebook; update the base directory when running in another environment.</p>
+ <pre><code>satchel/
+├── train/                  # 200 normal company/catalog images
+├── test/
+│   ├── customer_good/      # 20 normal customer images
+│   └── customer_defect/    # 20 defect customer images
+└── results/                # exported tables, scores, and visualizations</code></pre>
+ <h3>Notebook path configuration</h3>
+ <pre><code>BASE_DIR = Path("/content/drive/MyDrive/.../satchel")
+TRAIN_PATH = BASE_DIR / "train"
+CUSTOMER_GOOD_PATH = BASE_DIR / "test" / "customer_good"
+CUSTOMER_DEFECT_PATH = BASE_DIR / "test" / "customer_defect"
+OUTPUT_PATH = BASE_DIR / "results"</code></pre>
+ <div class="panel resources"><h3>Project materials</h3><ul>
+  <li><span data-resource="notebook">PatchCore notebook · [Add GitHub notebook URL]</span></li>
+  <li><span data-resource="repository">GitHub repository · [Add repository URL]</span></li>
+  <li><span data-resource="dataset">Dataset documentation · [Add permitted link or access note]</span></li>
+  <li><span data-resource="results">Experiment results · [Add CSV or results folder link]</span></li>
+ </ul></div>
+ <div class="note" style="margin-top:1rem"><strong>Privacy and dataset access</strong><p>Do not publish customer review photos or the complete dataset unless you have permission to redistribute them. The public repository can contain code, documentation, aggregated metrics, and selected images that are cleared for publication.</p></div>
+</section>
+
+<section id="references" aria-labelledby="references-title">
+ <h2 id="references-title">References and individual contribution</h2>
+ <ol class="references">
+  <li>Roth, K. et al. (2022). <em>Towards Total Recall in Industrial Anomaly Detection</em>. Proceedings of CVPR. <a href="https://arxiv.org/abs/2106.08265">Paper</a>.</li>
+  <li>PyTorch. <a href="https://pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html">Torchvision ResNet18 documentation</a>.</li>
+  <li>PyTorch. <a href="https://pytorch.org/vision/stable/models/mask_rcnn.html">Torchvision Mask R-CNN documentation</a>.</li>
+  <li>U²-Net / rembg. <a href="https://github.com/danielgatis/rembg">rembg repository</a>.</li>
+  <li>[Add dataset source, dataset license, and any additional method references actually used.]</li>
+ </ol>
+ <div class="panel" style="margin-top:1rem"><h3>Individual contribution</h3><p>[Describe your own dataset preparation, notebook implementation, experiment design, code modifications, evaluation, and analysis. Identify any reused libraries or pretrained models.]</p></div>
+</section>
+<footer>EEB532 Pattern Recognition · Cross-Domain PatchCore for Real-World Visual Anomaly Detection in E-Commerce Satchel Bags</footer>
+</article></main>
+<script>
+const figureFiles={
+ datasetSamples:"",pipeline:"",segmentation:"",heatmap:"",e7comparison:""
+};
+const materialLinks={notebook:"",repository:"",dataset:"",results:""};
+for(const placeholder of document.querySelectorAll("[data-figure]")){
+ const path=figureFiles[placeholder.dataset.figure];if(!path)continue;
+ const title=placeholder.closest(".result").querySelector("h3").textContent;
+ const link=document.createElement("a"),img=document.createElement("img");
+ link.href=path;link.className="figure-link";link.setAttribute("aria-label","View full-size figure: "+title);
+ img.alt=placeholder.querySelector("strong").textContent.replace(/^Add (a |an )?/i,"");img.decoding="async";
+ img.addEventListener("load",()=>{link.append(img);placeholder.replaceWith(link)},{once:true});
+ img.addEventListener("error",()=>{placeholder.lastElementChild.textContent="Image unavailable. Check the configured path."},{once:true});
+ img.src=path;
+}
+for(const label of document.querySelectorAll("[data-resource]")){
+ const url=materialLinks[label.dataset.resource];if(!url)continue;
+ const link=document.createElement("a");link.href=url;link.textContent=label.textContent.split(" · ")[0];label.replaceWith(link);
+}
+const nav=document.getElementById("report-nav"),menu=document.getElementById("menu-toggle"),mobile=window.matchMedia("(max-width: 48rem)"),navLinks=[...nav.querySelectorAll("a")];
+function setMenu(open){nav.dataset.collapsed=String(!open);menu.setAttribute("aria-expanded",String(open))}
+function highlightSection(){const target=window.location.hash||"#overview";for(const link of navLinks){if(link.hash===target)link.setAttribute("aria-current","location");else link.removeAttribute("aria-current")}}
+menu.hidden=false;setMenu(!mobile.matches);mobile.addEventListener("change",()=>setMenu(!mobile.matches));menu.addEventListener("click",()=>setMenu(nav.dataset.collapsed==="true"));
+nav.addEventListener("click",event=>{if(mobile.matches&&event.target.closest("a"))setMenu(false)});
+window.addEventListener("hashchange",highlightSection);highlightSection();
+</script>
+</body></html>
