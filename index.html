@@ -276,9 +276,14 @@ OUTPUT_PATH = BASE_DIR / "results"</code></pre>
 <footer>EEB532 Pattern Recognition · Cross-Domain PatchCore for Real-World Visual Anomaly Detection in E-Commerce Satchel Bags</footer>
 </article></main>
 <script>
-const figureFiles={
- datasetSamples:"",pipeline:"",segmentation:"",heatmap:"",e7comparison:""
+const figureFiles = {
+  datasetSamples: "dataset-samples.png",
+  pipeline: "pipeline.png",
+  segmentation: "figure 3.png",
+  heatmap: "figure 4.png",
+  e7comparison: "figure 5.png"
 };
+ 
 const materialLinks={notebook:"",repository:"",dataset:"",results:""};
 for(const placeholder of document.querySelectorAll("[data-figure]")){
  const path=figureFiles[placeholder.dataset.figure];if(!path)continue;
