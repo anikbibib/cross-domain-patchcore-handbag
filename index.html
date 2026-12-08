@@ -52,13 +52,13 @@ h1,h2,h3,p,ul,ol,dl,figure{margin:0}h1,h2,.result h3{font-family:var(--serif);li
   Normal product images from company catalog photography are used
   to build a representation of normal appearance, following the
   normal-only training paradigm commonly adopted in unsupervised
-  visual anomaly detection <a href="#ref2">[2]</a>, <a href="#ref3">[3]</a>.
+  visual anomaly detection <a href="#ref1">[1]</a>, <a href="#ref2">[2]</a>.
   The resulting PatchCore memory bank is then evaluated on customer
   review photographs, which may contain defects and differ from
   catalog images in viewpoint, background, and capture conditions.
   Such differences between professional product images and
   user-generated photographs have also been discussed in e-commerce
-  image retrieval research <a href="#ref1">[1]</a>.
+  image retrieval research <a href="#ref3">[3]</a>.
 </p>
 
 <div class="columns">
@@ -316,7 +316,16 @@ OUTPUT_PATH = BASE_DIR / "results"</code></pre>
  
 <ol class="references">
 
-  <li id="ref1">
+<li id="ref1">
+  X. Wang, Z. Sun, W. Zhang, Y. Zhou, and Y.-G. Jiang,
+  "Matching user photos to online products with robust deep features,"
+  in <em>Proc. 2016 ACM Int. Conf. Multimedia Retrieval (ICMR)</em>,
+  2016, pp. 7–14.
+  <a href="https://dl.acm.org/doi/10.1145/2911996.2912002"
+     target="_blank" rel="noopener noreferrer">Paper</a>.
+</li>
+
+  <li id="ref2">
     P. Bergmann, M. Fauser, D. Sattlegger, and C. Steger,
     "MVTec AD—A comprehensive real-world dataset for unsupervised
     anomaly detection," in
@@ -326,7 +335,7 @@ OUTPUT_PATH = BASE_DIR / "results"</code></pre>
        target="_blank" rel="noopener noreferrer">Paper</a>.
   </li>
 
-  <li id="ref2">
+  <li id="ref3">
     K. Roth, L. Pemula, J. Zepeda, B. Schölkopf, T. Brox, and P. Gehler,
     "Towards total recall in industrial anomaly detection," in
     <em>Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)</em>,
@@ -335,30 +344,25 @@ OUTPUT_PATH = BASE_DIR / "results"</code></pre>
        target="_blank" rel="noopener noreferrer">Paper</a>.
   </li>
 
-  <li id="ref3">
+  <li id="ref4">
     PyTorch, "Torchvision ResNet18 documentation."
     <a href="https://pytorch.org/vision/stable/models/generated/torchvision.models.resnet18.html"
        target="_blank" rel="noopener noreferrer">Documentation</a>.
   </li>
 
-  <li id="ref4">
+  <li id="ref5">
     PyTorch, "Torchvision Mask R-CNN documentation."
     <a href="https://pytorch.org/vision/stable/models/mask_rcnn.html"
        target="_blank" rel="noopener noreferrer">Documentation</a>.
   </li>
 
-  <li id="ref5">
+  <li id="ref6">
     X. Qin, Z. Zhang, C. Huang, M. Dehghan, O. R. Zaiane, and M. Jagersand,
     "U²-Net: Going deeper with nested U-structure for salient object
     detection," <em>Pattern Recognition</em>, vol. 106,
     Art. no. 107404, 2020.
     <a href="https://doi.org/10.1016/j.patcog.2020.107404"
        target="_blank" rel="noopener noreferrer">Paper</a>.
-  </li>
-
-  <li id="ref6">
-    [Add the actual dataset source and license information used
-    in this research.]
   </li>
 
 </ol>
